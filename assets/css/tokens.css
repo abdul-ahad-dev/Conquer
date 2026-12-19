@@ -4,10 +4,11 @@
 
 :root {
   /* Primary Brand */
-  --color-primary: #DC72F9;          /* Electric Orchid — Hero split, accents, primary CTAs */
-  --color-primary-hover: #C852EA;    /* Hover state */
-  --color-primary-dark: #9E35BD;     /* Accessible text/eyebrows on light backgrounds */
-  --color-primary-soft: #FBF0FE;     /* Subtle tinted section backgrounds */
+  --color-primary: #7827AF;          /* Royal Purple — Hero split, accents, primary CTAs */
+  --color-primary-hover: #621D91;    /* Hover state */
+  --color-primary-dark: #5B1A88;     /* Accessible text/eyebrows on light backgrounds */
+  --color-primary-light: #C68DF0;    /* Accessible purple accents on dark backgrounds */
+  --color-primary-soft: #F4ECFB;     /* Subtle tinted section backgrounds */
 
   /* Neutrals */
   --color-ink: #111111;              /* Primary headings & dark buttons */
@@ -75,7 +76,7 @@
   --shadow-sm: 0 2px 8px rgba(17, 17, 17, 0.05);
   --shadow-md: 0 10px 30px rgba(17, 17, 17, 0.08);
   --shadow-lg: 0 20px 50px rgba(17, 17, 17, 0.14);
-  --shadow-orchid: 0 12px 32px rgba(220, 114, 249, 0.28);
+  --shadow-orchid: 0 12px 32px rgba(120, 39, 175, 0.32);
 
   /* Transitions */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

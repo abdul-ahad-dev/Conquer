@@ -31,6 +31,9 @@
       dropdownTrigger.setAttribute('aria-expanded', 'true');
     };
 
+    dropdown.addEventListener('mouseenter', openDropdown);
+    dropdown.addEventListener('mouseleave', closeDropdown);
+
     dropdownTrigger.addEventListener('click', (event) => {
       event.stopPropagation();
       const isOpen = dropdown.classList.contains('is-open');

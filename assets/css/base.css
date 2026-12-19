@@ -187,7 +187,7 @@ p:last-child {
   color: rgba(255, 255, 255, 0.78);
 }
 
-/* Buttons — Strict WCAG Contrast (#111111 text on #DC72F9) */
+/* Buttons — Strict WCAG Contrast (#FFFFFF text on #7827AF) */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -215,7 +215,7 @@ p:last-child {
 
 .btn--primary {
   background-color: var(--color-primary);
-  color: var(--color-ink);
+  color: var(--color-white);
 }
 
 .btn--primary:hover {
@@ -254,7 +254,7 @@ p:last-child {
 .section--dark .btn--outline:hover {
   background-color: var(--color-primary);
   border-color: var(--color-primary);
-  color: var(--color-ink);
+  color: var(--color-white);
 }
 
 .btn--sm {

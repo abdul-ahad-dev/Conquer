@@ -8,10 +8,11 @@
 ```css
 :root {
   /* Primary Brand */
-  --color-primary: #DC72F9;          /* Electric Orchid — Hero split, accents, primary CTAs */
-  --color-primary-hover: #C852EA;    /* Hover state */
-  --color-primary-dark: #9E35BD;     /* Accessible text/eyebrows on light backgrounds */
-  --color-primary-soft: #FBF0FE;     /* Subtle tinted section backgrounds */
+  --color-primary: #7827AF;          /* Royal Purple — Hero split, accents, primary CTAs */
+  --color-primary-hover: #621D91;    /* Hover state */
+  --color-primary-dark: #5B1A88;     /* Accessible text/eyebrows on light backgrounds */
+  --color-primary-light: #C68DF0;    /* Accessible purple accents on dark backgrounds */
+  --color-primary-soft: #F4ECFB;     /* Subtle tinted section backgrounds */
 
   /* Neutrals */
   --color-ink: #111111;              /* Primary headings & dark buttons */
