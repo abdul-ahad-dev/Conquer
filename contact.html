@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6,12 +6,14 @@
   <title>Contact Us | Conquer 360 — Request a Proposal</title>
   <meta name="description" content="Take the first step toward growth. Contact Conquer 360's studios or submit a project inquiry to speak with our senior strategists.">
   <link rel="canonical" href="https://conquer-360.com/contact">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Conquer 360">
   <meta property="og:title" content="Contact Us | Conquer 360 — Request a Proposal">
   <meta property="og:description" content="Take the first step toward growth. Contact Conquer 360's studios or submit a project inquiry.">
   <meta property="og:url" content="https://conquer-360.com/contact">
+  <meta property="og:image" content="https://conquer-360.com/assets/images/hero-cityscape.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +23,47 @@
   <link rel="stylesheet" href="/assets/css/base.css">
   <link rel="stylesheet" href="/assets/css/components.css">
   <link rel="stylesheet" href="/assets/css/pages.css">
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://conquer-360.com/#organization",
+        "name": "Conquer 360",
+        "url": "https://conquer-360.com",
+        "logo": "https://conquer-360.com/assets/images/conquer-logo-white.svg"
+      },
+      {
+        "@type": "WebPage",
+        "name": "Contact Us | Conquer 360 — Request a Proposal",
+        "description": "Take the first step toward growth. Contact Conquer 360",
+        "url": "https://conquer-360.com/contact",
+        "isPartOf": {
+          "@id": "https://conquer-360.com/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://conquer-360.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact Us",
+            "item": "https://conquer-360.com/contact"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>

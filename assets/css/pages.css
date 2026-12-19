@@ -93,7 +93,7 @@
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #FFFFFF;
+  color: var(--color-white);
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
   margin-bottom: var(--space-3);
 }
@@ -106,7 +106,7 @@
   font-size: clamp(3.15rem, 8.5vw, 7.8rem);
   font-weight: 900;
   line-height: 0.92;
-  color: #FFFFFF;
+  color: var(--color-white);
   letter-spacing: -0.02em;
   text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
 }
@@ -115,7 +115,7 @@
   width: 1.05em;
   height: 1.05em;
   border-radius: 50%;
-  background: #DC72F9;
+  background: var(--color-primary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -576,7 +576,7 @@
 
 /* Section 9: Dark OUR PARTNERS Band + Marquee & Clients Logo Wall */
 .partners-dark-band {
-  background-color: #262629;
+  background-color: var(--color-dark-muted);
   color: var(--color-white);
   padding-block: var(--space-section);
   overflow: hidden;
@@ -622,8 +622,8 @@
   overflow: hidden;
   margin-bottom: var(--space-10);
   padding-block: var(--space-4);
-  mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
 }
 
 .partners-marquee__track {
@@ -960,7 +960,7 @@
   align-items: center;
   justify-content: center;
   padding: var(--space-6);
-  background: radial-gradient(circle at 30% 30%, #2b2434 0%, #0f0f12 85%);
+  background: radial-gradient(circle at 30% 30%, var(--color-dark-plum) 0%, var(--color-dark-bg) 85%);
   color: var(--color-white);
 }
 
@@ -1954,7 +1954,7 @@
 .service-split-hero__scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #0F0F12 36%, rgba(15, 15, 18, 0.72) 68%, rgba(15, 15, 18, 0.35) 100%);
+  background: linear-gradient(90deg, var(--color-dark-bg) 36%, rgba(15, 15, 18, 0.72) 68%, rgba(15, 15, 18, 0.35) 100%);
   z-index: 1;
 }
 
@@ -1992,7 +1992,7 @@
 }
 
 .split-50-50__dark {
-  background-color: #1A1A1F;
+  background-color: var(--color-dark-card);
   color: var(--color-white);
   padding: clamp(3rem, 6vw, 5.5rem) clamp(1.5rem, 5vw, 4.5rem);
   display: flex;
@@ -2213,7 +2213,7 @@
 }
 
 .clients-quote-band {
-  background-color: #262629;
+  background-color: var(--color-dark-muted);
   color: var(--color-white);
   padding-block: var(--space-section);
 }

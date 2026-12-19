@@ -596,7 +596,7 @@
    ========================================================================== */
 .lead-section {
   position: relative;
-  background: linear-gradient(135deg, #DC72F9 0%, #C852EA 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: var(--color-white);
   overflow: hidden;
   padding-block: clamp(4.5rem, 8vw, 7rem);
@@ -717,12 +717,12 @@
 .form-input.is-invalid,
 .form-select.is-invalid,
 .form-textarea.is-invalid {
-  border-bottom-color: #111111;
+  border-bottom-color: var(--color-ink);
 }
 
 .form-error {
   font-size: var(--text-xs);
-  color: #111111;
+  color: var(--color-ink);
   font-weight: 700;
   min-height: 1em;
 }
@@ -915,7 +915,7 @@
   right: 0;
   bottom: 0;
   width: min(100vw, 470px);
-  background-color: #1D1D20;
+  background-color: var(--color-dark-elevated);
   color: var(--color-white);
   padding: clamp(1.75rem, 4vw, 2.5rem);
   overflow-y: auto;
@@ -990,7 +990,7 @@
 }
 
 .proposal-drawer__select option {
-  background-color: #1D1D20;
+  background-color: var(--color-dark-elevated);
   color: var(--color-white);
 }
 

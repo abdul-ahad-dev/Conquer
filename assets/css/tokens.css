@@ -18,6 +18,11 @@
   --color-white: #FFFFFF;
   --color-dark-bg: #0F0F12;          /* Footer & dark contrast bands */
   --color-dark-surface: #1A1A20;     /* Elevated dark cards */
+  --color-dark-card: #1A1A1F;        /* Dark feature cards */
+  --color-dark-elevated: #1D1D20;    /* Footer / drawer elevated controls */
+  --color-dark-muted: #262629;       /* Dark hover / muted surfaces */
+  --color-dark-subtle: #26262B;      /* Dark button hover */
+  --color-dark-plum: #2B2434;        /* Dark radial gradient highlight */
 
   /* Semantic Status */
   --color-success: #15803D;
