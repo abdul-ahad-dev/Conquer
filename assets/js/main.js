@@ -21,18 +21,26 @@
   const dropdownTrigger = document.querySelector('[data-dropdown-trigger]');
 
   if (dropdown && dropdownTrigger) {
+    let closeTimer = null;
+
     const closeDropdown = () => {
       dropdown.classList.remove('is-open');
       dropdownTrigger.setAttribute('aria-expanded', 'false');
     };
 
     const openDropdown = () => {
+      if (closeTimer) {
+        clearTimeout(closeTimer);
+        closeTimer = null;
+      }
       dropdown.classList.add('is-open');
       dropdownTrigger.setAttribute('aria-expanded', 'true');
     };
 
     dropdown.addEventListener('mouseenter', openDropdown);
-    dropdown.addEventListener('mouseleave', closeDropdown);
+    dropdown.addEventListener('mouseleave', () => {
+      closeTimer = setTimeout(closeDropdown, 120);
+    });
 
     dropdownTrigger.addEventListener('click', (event) => {
       event.stopPropagation();
