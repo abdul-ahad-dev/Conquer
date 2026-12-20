@@ -456,24 +456,32 @@
   font-weight: 700;
 }
 
-/* 2. Accordion Component
+/* 2. Accordion Component — Soft-Rounded Floating Pill Cards
    ========================================================================== */
 .accordion {
   display: flex;
   flex-direction: column;
-  border-top: 1px solid var(--color-border);
 }
 
 .accordion-item {
-  border-bottom: 1px solid var(--color-border);
-  border-left: 3px solid transparent;
-  padding-left: var(--space-3);
-  transition: border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
+  background: var(--color-white);
+  border-radius: 28px;
+  padding: 20px 28px;
+  margin-bottom: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  box-shadow: 0 8px 26px rgba(17, 17, 17, 0.06);
+  transition: box-shadow 0.25s ease, transform 0.25s ease, border-radius 0.25s ease, border-color 0.25s ease;
+}
+
+.accordion-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(17, 17, 17, 0.08);
 }
 
 .accordion-item.is-open {
-  border-left-color: var(--color-primary);
-  background-color: rgba(251, 240, 254, 0.35);
+  border-radius: 24px;
+  border-color: rgba(120, 39, 175, 0.14);
+  box-shadow: 0 12px 32px rgba(17, 17, 17, 0.09);
 }
 
 .accordion-trigger {
@@ -482,12 +490,12 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4);
-  padding: var(--space-6) var(--space-2);
+  padding: 0;
   background: transparent;
   border: 0;
   text-align: left;
   font-family: var(--font-display);
-  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
   font-weight: 700;
   color: var(--color-ink);
   transition: color var(--duration-fast) var(--ease-out);
@@ -500,7 +508,7 @@
 .accordion-trigger__title {
   display: flex;
   align-items: baseline;
-  gap: var(--space-4);
+  gap: var(--space-3);
 }
 
 .accordion-trigger__num {
@@ -511,39 +519,24 @@
 }
 
 .accordion-trigger__icon {
-  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   width: 28px;
   height: 28px;
-  border-radius: 50%;
-  border: 1.5px solid var(--color-border);
+  color: var(--color-primary-dark);
   flex-shrink: 0;
-  transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
+  transition: transform 0.26s var(--ease-out);
 }
 
-.accordion-trigger__icon::before,
-.accordion-trigger__icon::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 12px;
-  height: 2px;
-  background-color: var(--color-ink);
-  transform: translate(-50%, -50%);
-  transition: transform var(--duration-base) var(--ease-out);
-}
-
-.accordion-trigger__icon::after {
-  transform: translate(-50%, -50%) rotate(90deg);
+.accordion-trigger__icon svg {
+  width: 18px;
+  height: 18px;
+  display: block;
 }
 
 .accordion-item.is-open .accordion-trigger__icon {
-  background-color: var(--color-primary);
-  border-color: var(--color-primary);
-}
-
-.accordion-item.is-open .accordion-trigger__icon::after {
-  transform: translate(-50%, -50%) rotate(0deg);
+  transform: rotate(180deg);
 }
 
 /* Smooth CSS Grid Height Transition */
@@ -562,8 +555,10 @@
 }
 
 .accordion-panel__content {
-  padding: 0 var(--space-2) var(--space-6) calc(var(--space-2) + 2.1rem);
+  padding-top: var(--space-4);
   color: var(--color-body);
+  font-size: 0.96rem;
+  line-height: 1.65;
   max-width: 60ch;
 }
 
