@@ -7,12 +7,12 @@
 ## 1. Color Palette
 ```css
 :root {
-  /* Primary Brand — Lounge Lizard Coral-Red Family */
-  --color-primary: #F25C4D;          /* Hero left panel, Let's Talk pill, primary CTAs, circular C badge, Request Proposal tab */
-  --color-primary-hover: #DC4738;    /* Button hovers, active states */
-  --color-primary-dark: #C93A2B;     /* Accessible coral text, eyebrows, & links on white backgrounds */
-  --color-primary-light: #FF8A7E;    /* Accessible coral accents on dark backgrounds */
-  --color-primary-soft: #FFF2F0;     /* Subtle tinted cards & active accordion highlights */
+  /* Primary Brand — Conquer 360 Royal Purple Family */
+  --color-primary: #7827AF;          /* Hero left panel, Let's Talk pill, primary CTAs, circular C badge, Request Proposal tab */
+  --color-primary-hover: #621D91;    /* Button hovers, active states */
+  --color-primary-dark: #5B1A88;     /* Accessible purple text, eyebrows, & links on white backgrounds */
+  --color-primary-light: #C68DF0;    /* Accessible purple accents on dark backgrounds */
+  --color-primary-soft: #F4ECFB;     /* Subtle tinted cards & active accordion highlights */
 
   /* Neutrals — Clean Editorial Contrast */
   --color-ink: #1A1A1D;              /* Headings, body anchors, dark buttons */

@@ -1,6 +1,6 @@
 /**
  * Conquer 360 — Lead Form Validation & Submission
- * Supports First/Last Name underline fields on #F25C4D Let's Talk section
+ * Supports First/Last Name underline fields on #7827AF Let's Talk section
  */
 
 (() => {
