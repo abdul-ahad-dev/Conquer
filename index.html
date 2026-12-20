@@ -507,48 +507,255 @@
       </div>
     </section>
 
-    <!-- 8. Why Choose Conquer 360 (6-Card Grid) -->
-    <section class="section section--surface" id="why-conquer" aria-labelledby="why-heading">
+    <!-- 7b. Featured Work Showcase Carousel (PDF Page 4 — #202020) -->
+    <section class="section featured-work-band" id="featured-work-carousel" aria-labelledby="fw-heading">
+      <div class="container featured-work-split">
+        <div>
+          <p class="featured-work__eyebrow" id="fw-heading">FEATURED WORK</p>
+          <h2 class="featured-work__title" id="fw-title">Vanguard Cloud</h2>
+          <p class="featured-work__copy" id="fw-copy">
+            Vanguard Cloud is a leading B2B SaaS platform unifying enterprise workflow automation, real-time analytics, and AI-assisted revenue operations.
+          </p>
+          <a href="/work" class="btn btn--primary" id="fw-link">View Work</a>
+          <div class="featured-work__dots" role="group" aria-label="Featured work slides">
+            <button type="button" class="featured-work__dot is-active" aria-label="Slide 1"></button>
+            <button type="button" class="featured-work__dot" aria-label="Slide 2"></button>
+            <button type="button" class="featured-work__dot" aria-label="Slide 3"></button>
+            <button type="button" class="featured-work__dot" aria-label="Slide 4"></button>
+          </div>
+        </div>
+
+        <div class="featured-work-stage">
+          <button type="button" class="featured-work-arrow" id="fw-prev" aria-label="Previous featured project">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="featured-work-frame">
+            <img id="fw-img" src="/assets/images/work-01.jpg" alt="Vanguard Cloud enterprise SaaS web flagship" loading="lazy">
+          </div>
+          <button type="button" class="featured-work-arrow" id="fw-next" aria-label="Next featured project">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7c. Challenges Pill Accordion (PDF Page 4-5 — #F1F1F1) -->
+    <section class="section section--surface" id="challenges" aria-labelledby="challenges-heading">
+      <div class="container challenges-split">
+        <div>
+          <h2 class="section-heading" id="challenges-heading">Conquer 360 Solves Your Web Design, Development and Digital Marketing Challenges</h2>
+          <div style="margin-top: var(--space-6);">
+            <a href="#lets-talk" class="btn btn--primary">Get My Custom Quote</a>
+          </div>
+        </div>
+
+        <div class="accordion" data-accordion>
+          <div class="accordion-item is-open" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="chal-panel-1" id="chal-btn-1">
+              <span class="accordion-trigger__title">Would a website redesign bring more traffic?</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <div class="accordion-panel" id="chal-panel-1" role="region" aria-labelledby="chal-btn-1">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  <div class="challenge-inner-grid">
+                    <p style="margin: 0;">
+                      Without consistent site traffic, you are leaving money on the table. Our web design and development team pairs UI/UX clarity with technical SEO and AI search architecture to attract high-intent buyers.
+                    </p>
+                    <div>
+                      <ul class="challenge-bullets">
+                        <li>Boost website presence on search engines</li>
+                        <li>Capture targeted site traffic</li>
+                        <li>Turn site visitors into leads and customers</li>
+                      </ul>
+                      <a href="/services/web-design" class="btn btn--primary btn--sm">Explore Web Design Services</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="chal-panel-2" id="chal-btn-2">
+              <span class="accordion-trigger__title">My website isn&rsquo;t generating enough leads</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <div class="accordion-panel" id="chal-panel-2" role="region" aria-labelledby="chal-btn-2">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  We audit buyer friction, restructure above-the-fold messaging around the 7-Second Rule, and deploy conversion-tested lead capture flows that turn passive traffic into qualified pipeline.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="chal-panel-3" id="chal-btn-3">
+              <span class="accordion-trigger__title">My ecommerce website is continuously losing sales.</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <div class="accordion-panel" id="chal-panel-3" role="region" aria-labelledby="chal-btn-3">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  From sub-second PDP load times to frictionless checkout CRO and retention flows, we engineer Shopify Plus and custom storefronts built to lift conversion rate and average order value.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="chal-panel-4" id="chal-btn-4">
+              <span class="accordion-trigger__title">I want to improve Digital Marketing ROI, but keeping up with trends is a full-time job.</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <div class="accordion-panel" id="chal-panel-4" role="region" aria-labelledby="chal-btn-4">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  Our senior performance team manages SEO, AI Search (GEO), paid search, and paid social under unified attribution—so every dollar is tracked against pipeline and ROAS.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="chal-panel-5" id="chal-btn-5">
+              <span class="accordion-trigger__title">How often should a website be updated or upgraded?</span>
+              <span class="accordion-trigger__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <div class="accordion-panel" id="chal-panel-5" role="region" aria-labelledby="chal-btn-5">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  High-performing brands treat their website as a living product—shipping continuous CRO, content, and technical updates monthly with major architectural refreshes every 2–3 years.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7d. View Our Work 6-Card Grid (PDF Page 5-6 — #FFFFFF) -->
+    <section class="section" id="view-work" aria-labelledby="view-work-heading">
       <div class="container">
-        <span class="eyebrow">The Conquer 360 Advantage</span>
-        <h2 class="section-heading" id="why-heading">WHY COMPANIES CHOOSE CONQUER 360</h2>
+        <h2 class="section-heading" id="view-work-heading">View Our Work</h2>
+        <p class="section-lead">
+          From established companies to emerging brands, we&rsquo;ve designed and developed digital experiences across industries.
+        </p>
 
-        <div class="why-grid">
-          <article class="why-card">
-            <span class="why-card__num">01</span>
-            <h3 class="why-card__title">Proven Experience</h3>
-            <p>Decades of combined leadership launching high-performing brand and web ecosystems across competitive B2B and consumer markets.</p>
+        <div class="work-showcase-grid">
+          <article class="work-showcase-card">
+            <div class="work-showcase-card__media">
+              <img src="/assets/images/work-01.jpg" alt="Vanguard Cloud enterprise SaaS website" loading="lazy">
+            </div>
+            <span class="work-showcase-card__tags">B2B, Technology, SaaS</span>
+            <h3 class="work-showcase-card__title">Vanguard Cloud</h3>
+            <p class="work-showcase-card__desc">Enterprise SaaS repositioning, modular design system, and conversion-focused web flagship lifting qualified demos +94%.</p>
+            <a href="/work" class="work-showcase-card__link">View Work &raquo;</a>
           </article>
 
-          <article class="why-card">
-            <span class="why-card__num">02</span>
-            <h3 class="why-card__title">Strategy + Design + Development</h3>
-            <p>One integrated team owns positioning, visual craft, and technical execution—eliminating handoff friction and diluted vision.</p>
+          <article class="work-showcase-card">
+            <div class="work-showcase-card__media">
+              <img src="/assets/images/work-02.jpg" alt="Northstar Health patient portal and brand system" loading="lazy">
+            </div>
+            <span class="work-showcase-card__tags">Healthcare, Life Sciences</span>
+            <h3 class="work-showcase-card__title">Northstar Health</h3>
+            <p class="work-showcase-card__desc">Unified multi-clinic brand guidelines book, WCAG 2.2 patient portal, and regional organic search growth.</p>
+            <a href="/work" class="work-showcase-card__link">View Work &raquo;</a>
           </article>
 
-          <article class="why-card">
-            <span class="why-card__num">03</span>
-            <h3 class="why-card__title">Custom, Not Cookie-Cutter</h3>
-            <p>Every layout, interaction, and messaging hierarchy is tailored to your buyers rather than forced into a generic theme.</p>
+          <article class="work-showcase-card">
+            <div class="work-showcase-card__media">
+              <img src="/assets/images/case-study-featured.jpg" alt="Kinetix Commerce headless Shopify storefront" loading="lazy">
+            </div>
+            <span class="work-showcase-card__tags">E-Commerce, D2C, Paid Social</span>
+            <h3 class="work-showcase-card__title">Kinetix Commerce</h3>
+            <p class="work-showcase-card__desc">Headless Shopify Plus storefront and paid social scaling delivering +310% peak campaign ROAS.</p>
+            <a href="/work" class="work-showcase-card__link">View Work &raquo;</a>
           </article>
 
-          <article class="why-card">
-            <span class="why-card__num">04</span>
-            <h3 class="why-card__title">Built for Performance</h3>
-            <p>Sub-second rendering, semantic HTML5, and lean CSS/JS engineered to pass Core Web Vitals and convert mobile traffic.</p>
+          <article class="work-showcase-card">
+            <div class="work-showcase-card__media">
+              <img src="/assets/images/process-03.jpg" alt="Meridian FinTech web architecture and SEO" loading="lazy">
+            </div>
+            <span class="work-showcase-card__tags">FinTech, Enterprise</span>
+            <h3 class="work-showcase-card__title">Meridian FinTech</h3>
+            <p class="work-showcase-card__desc">Zero-bloat web architecture, entity-rich JSON-LD schema, and technical SEO growing organic traffic +420%.</p>
+            <a href="/work" class="work-showcase-card__link">View Work &raquo;</a>
           </article>
 
-          <article class="why-card">
-            <span class="why-card__num">05</span>
-            <h3 class="why-card__title">Experienced Team</h3>
-            <p>You collaborate directly with senior strategists, creative directors, and lead engineers—never handed off to junior layers.</p>
+          <article class="work-showcase-card">
+            <div class="work-showcase-card__media">
+              <img src="/assets/images/process-02.jpg" alt="Velora Atelier luxury commerce experience" loading="lazy">
+            </div>
+            <span class="work-showcase-card__tags">Luxury Retail, E-Commerce</span>
+            <h3 class="work-showcase-card__title">Velora Atelier</h3>
+            <p class="work-showcase-card__desc">Editorial luxury D2C storefront, bespoke typography system, and checkout CRO lifting AOV by 27%.</p>
+            <a href="/work" class="work-showcase-card__link">View Work &raquo;</a>
           </article>
 
-          <article class="why-card">
-            <span class="why-card__num">06</span>
-            <h3 class="why-card__title">Long-Term Partnership</h3>
-            <p>Launch is just day one. We stay beside your team for ongoing CRO, search growth, campaign creative, and platform evolution.</p>
+          <article class="work-showcase-card">
+            <div class="work-showcase-card__media">
+              <img src="/assets/images/process-04.jpg" alt="Apex Logistics B2B RFQ portal" loading="lazy">
+            </div>
+            <span class="work-showcase-card__tags">B2B, Manufacturing, Logistics</span>
+            <h3 class="work-showcase-card__title">Apex Logistics</h3>
+            <p class="work-showcase-card__desc">Custom B2B RFQ portal engineered for 100-score mobile Core Web Vitals and ERP integration.</p>
+            <a href="/work" class="work-showcase-card__link">View Work &raquo;</a>
           </article>
+        </div>
+
+        <div style="text-align: center;">
+          <a href="/work" class="btn btn--primary">View All Industry Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Why Choose Conquer 360 — Full-Bleed #7827AF Band (PDF Page 6) -->
+    <section class="section why-band" id="why-conquer" aria-labelledby="why-heading">
+      <div class="container">
+        <h2 class="why-band__heading" id="why-heading">WHY COMPANIES CHOOSE CONQUER 360 FOR WEB DESIGN</h2>
+
+        <div class="why-2col-grid">
+          <div class="why-2col-item">
+            <h3 class="why-2col-item__title">Proven Experience</h3>
+            <p class="why-2col-item__copy">Decades of combined leadership launching high-performing brand and web ecosystems across competitive B2B and consumer markets.</p>
+          </div>
+
+          <div class="why-2col-item">
+            <h3 class="why-2col-item__title">Experienced Team</h3>
+            <p class="why-2col-item__copy">Our designers, developers, strategists, and marketers work together throughout the project—never passed off to junior layers.</p>
+          </div>
+
+          <div class="why-2col-item">
+            <h3 class="why-2col-item__title">Strategy + Design + Development</h3>
+            <p class="why-2col-item__copy">You don&rsquo;t have to coordinate multiple agencies. Our team brings strategy, creative, UX, development, and marketing together under one roof.</p>
+          </div>
+
+          <div class="why-2col-item">
+            <h3 class="why-2col-item__title">Long-Term Partnership</h3>
+            <p class="why-2col-item__copy">Our relationship doesn&rsquo;t end when your website launches. We continue supporting your website and digital marketing as your business evolves.</p>
+          </div>
+
+          <div class="why-2col-item">
+            <h3 class="why-2col-item__title">Custom, Not Cookie-Cutter</h3>
+            <p class="why-2col-item__copy">We build websites around your brand, customers, business objectives, and technology requirements—never forced into generic templates.</p>
+          </div>
+
+          <div class="why-2col-item">
+            <h3 class="why-2col-item__title">Built for Performance</h3>
+            <p class="why-2col-item__copy">We consider usability, responsiveness, SEO, AI search, accessibility, conversion, and scalability throughout the entire build process.</p>
+          </div>
         </div>
 
         <a href="#lets-talk" class="btn btn--dark">Talk To Our Team</a>
@@ -603,6 +810,57 @@
         </div>
 
         <a href="#lets-talk" class="btn btn--primary">Request Partnership</a>
+      </div>
+    </section>
+
+    <!-- 9a. Credentials Tabbed Showcase (PDF Page 7 — Cityscape + White Card) -->
+    <section class="section credentials-band" id="credentials-showcase" aria-labelledby="credentials-heading">
+      <div class="credentials-band__scrim" aria-hidden="true"></div>
+      <div class="container credentials-grid">
+        <div>
+          <h2 class="credentials-heading" id="credentials-heading">CREDENTIALS</h2>
+          <p class="credentials-sub">Our Web Design Company has Street Cred</p>
+          <a href="#lets-talk" class="btn btn--primary">Let's Talk</a>
+        </div>
+
+        <div class="credentials-card">
+          <div class="credentials-tabs" role="tablist" aria-label="Agency Credentials">
+            <button type="button" class="credentials-tab is-active" role="tab" aria-selected="true" data-cred-tab="testimonials">Client Testimonials</button>
+            <button type="button" class="credentials-tab" role="tab" aria-selected="false" data-cred-tab="awards">Awards &amp; Recognition</button>
+            <button type="button" class="credentials-tab" role="tab" aria-selected="false" data-cred-tab="industry">Industry Contributions</button>
+          </div>
+
+          <div class="credentials-panel is-active" data-cred-panel="testimonials" role="tabpanel">
+            <div class="credentials-quote-row">
+              <button type="button" class="credentials-nav-btn" id="cred-prev" aria-label="Previous testimonial">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <div style="flex: 1;">
+                <blockquote class="credentials-quote" id="cred-quote-text">
+                  &ldquo;Our leadership team reviewed the new brand concepts and digital flagship—everyone agreed the energy, clarity, and commercial focus brought our brand to life.&rdquo;
+                </blockquote>
+                <div class="credentials-author" id="cred-quote-author">VP of Marketing, Vanguard Cloud</div>
+              </div>
+              <button type="button" class="credentials-nav-btn" id="cred-next" aria-label="Next testimonial">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="credentials-panel" data-cred-panel="awards" role="tabpanel">
+            <blockquote class="credentials-quote">
+              Rated 4.9/5 on Clutch, 5/5 on Google Reviews, and recognized for enterprise B2B web architecture, headless commerce, and conversion-engineered brand systems.
+            </blockquote>
+            <div class="credentials-author">250+ Brands Transformed &bull; Certified Shopify, Google &amp; HubSpot Partner</div>
+          </div>
+
+          <div class="credentials-panel" data-cred-panel="industry" role="tabpanel">
+            <blockquote class="credentials-quote">
+              Our strategists and engineers publish open benchmarks on Core Web Vitals, Generative Engine Optimization (GEO), and accessible WCAG 2.2 design systems.
+            </blockquote>
+            <div class="credentials-author">Conquer 360 Research &amp; Strategy Practice</div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -690,6 +948,42 @@
 
       <div class="container clients-marquee-cta">
         <a href="/clients" class="clients-marquee-btn">View Full List</a>
+      </div>
+    </section>
+
+    <!-- 10. Latest Insights 3-Article Grid (PDF Page 7-8 — #FFFFFF) -->
+    <section class="section" id="latest-insights" aria-labelledby="insights-home-heading">
+      <div class="container">
+        <div class="insights-header-row">
+          <h2 class="section-heading" id="insights-home-heading" style="margin: 0;">Latest Insights</h2>
+          <a href="/insights" class="btn btn--primary">View All Articles</a>
+        </div>
+
+        <div class="insights-3col">
+          <article class="insight-card">
+            <div class="insight-card__media">
+              <img src="/assets/images/process-05.jpg" alt="Is Your E-Commerce Website Ready for AI Search?" loading="lazy">
+            </div>
+            <h3 class="insight-card__title">Is Your E-Commerce Website Ready for AI Search?</h3>
+            <span class="insight-card__meta">December 2026 &bull; 12 min read</span>
+          </article>
+
+          <article class="insight-card">
+            <div class="insight-card__media">
+              <img src="/assets/images/workshop-01.jpg" alt="Does Your Web Design Need to Be Optimized for ChatGPT and AI Search?" loading="lazy">
+            </div>
+            <h3 class="insight-card__title">Does Your Web Design Need to Be Optimized for ChatGPT and AI Search?</h3>
+            <span class="insight-card__meta">November 2026 &bull; 15 min read</span>
+          </article>
+
+          <article class="insight-card">
+            <div class="insight-card__media">
+              <img src="/assets/images/hero-agency.jpg" alt="Why Website Traffic Is No Longer the Only SEO Metric That Matters" loading="lazy">
+            </div>
+            <h3 class="insight-card__title">Why Website Traffic Is No Longer the Only SEO Metric That Matters</h3>
+            <span class="insight-card__meta">October 2026 &bull; 10 min read</span>
+          </article>
+        </div>
       </div>
     </section>
 

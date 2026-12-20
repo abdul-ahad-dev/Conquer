@@ -373,3 +373,122 @@
     });
   }
 })();
+
+// 9. Featured Work Showcase Carousel & Credentials Tabbed Card (Home Page)
+(() => {
+  'use strict';
+
+  const fwWrap = document.getElementById('featured-work-carousel');
+  if (fwWrap) {
+    const fwSlides = [
+      {
+        title: 'Vanguard Cloud',
+        copy: 'Vanguard Cloud is a leading B2B SaaS platform unifying enterprise workflow automation, real-time analytics, and AI-assisted revenue operations.',
+        img: '/assets/images/work-01.jpg',
+        alt: 'Vanguard Cloud enterprise SaaS web flagship',
+        href: '/work'
+      },
+      {
+        title: 'Northstar Health',
+        copy: 'Multi-clinic healthcare network unified with a modern brand architecture, WCAG 2.2 patient portal, and high-intent regional search.',
+        img: '/assets/images/work-02.jpg',
+        alt: 'Northstar Health digital platform showcase',
+        href: '/work'
+      },
+      {
+        title: 'Kinetix Commerce',
+        copy: 'Headless Shopify Plus storefront and full-funnel paid acquisition engine engineered for rapid D2C conversion velocity.',
+        img: '/assets/images/case-study-featured.jpg',
+        alt: 'Kinetix Commerce e-commerce experience',
+        href: '/work'
+      },
+      {
+        title: 'Meridian FinTech',
+        copy: 'Zero-bloat web architecture, entity-rich JSON-LD schema, and technical SEO growing qualified enterprise pipeline.',
+        img: '/assets/images/process-04.jpg',
+        alt: 'Meridian FinTech web architecture',
+        href: '/work'
+      }
+    ];
+
+    const titleEl = document.getElementById('fw-title');
+    const copyEl = document.getElementById('fw-copy');
+    const imgEl = document.getElementById('fw-img');
+    const linkEl = document.getElementById('fw-link');
+    const prevBtn = document.getElementById('fw-prev');
+    const nextBtn = document.getElementById('fw-next');
+    const dots = Array.from(fwWrap.querySelectorAll('.featured-work__dot'));
+    let idx = 0;
+
+    const renderFw = (nextIdx) => {
+      idx = (nextIdx + fwSlides.length) % fwSlides.length;
+      const item = fwSlides[idx];
+      if (titleEl) titleEl.textContent = item.title;
+      if (copyEl) copyEl.textContent = item.copy;
+      if (linkEl) linkEl.setAttribute('href', item.href);
+      if (imgEl) {
+        imgEl.style.opacity = '0.35';
+        window.setTimeout(() => {
+          imgEl.src = item.img;
+          imgEl.alt = item.alt;
+          imgEl.style.opacity = '1';
+        }, 120);
+      }
+      dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+    };
+
+    if (prevBtn) prevBtn.addEventListener('click', () => renderFw(idx - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => renderFw(idx + 1));
+    dots.forEach((dot, i) => dot.addEventListener('click', () => renderFw(i)));
+  }
+
+  const credWrap = document.getElementById('credentials-showcase');
+  if (credWrap) {
+    const tabBtns = Array.from(credWrap.querySelectorAll('[data-cred-tab]'));
+    const panels = Array.from(credWrap.querySelectorAll('[data-cred-panel]'));
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.credTab;
+        tabBtns.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        panels.forEach((p) => {
+          p.classList.toggle('is-active', p.dataset.credPanel === target);
+        });
+      });
+    });
+
+    const quotes = [
+      {
+        quote: '“Our leadership team reviewed the new brand concepts and digital flagship—everyone agreed the energy, clarity, and commercial focus brought our brand to life.”',
+        author: 'VP of Marketing, Vanguard Cloud'
+      },
+      {
+        quote: '“Conquer 360 rebuilt our entire web architecture and search foundation in 10 weeks. Qualified pipeline jumped 94% in the first quarter after launch.”',
+        author: 'Chief Revenue Officer, Meridian FinTech'
+      },
+      {
+        quote: '“Having brand strategy, UI/UX, and full-stack engineering under one roof eliminated every handoff bottleneck we experienced with past agencies.”',
+        author: 'Head of Digital, Kinetix Commerce'
+      }
+    ];
+
+    const quoteEl = document.getElementById('cred-quote-text');
+    const authorEl = document.getElementById('cred-quote-author');
+    const qPrev = document.getElementById('cred-prev');
+    const qNext = document.getElementById('cred-next');
+    let qIdx = 0;
+
+    const renderQuote = (nextIdx) => {
+      qIdx = (nextIdx + quotes.length) % quotes.length;
+      if (quoteEl) quoteEl.textContent = quotes[qIdx].quote;
+      if (authorEl) authorEl.textContent = quotes[qIdx].author;
+    };
+
+    if (qPrev) qPrev.addEventListener('click', () => renderQuote(qIdx - 1));
+    if (qNext) qNext.addEventListener('click', () => renderQuote(qIdx + 1));
+  }
+})();
