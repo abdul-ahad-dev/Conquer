@@ -500,7 +500,12 @@
   color: rgba(255, 255, 255, 0.85);
 }
 
-/* Section 7: Web Design + Digital Marketing Integration */
+/* Section 7: Web Design + Digital Marketing Integration (Full-Bleed #7827AF Band) */
+.section--brand-band {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
 .integration-split {
   display: grid;
   grid-template-columns: 1fr;
@@ -510,55 +515,79 @@
 
 @media (min-width: 960px) {
   .integration-split {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1.05fr 0.95fr;
     gap: 64px;
   }
 }
 
+.integration-display-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.6vw, 4.25rem);
+  font-weight: 900;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+  color: var(--color-white);
+  margin: 0;
+}
+
+.integration-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.integration-lead {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: var(--space-4);
+}
+
+.integration-copy {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: var(--space-6);
+}
+
 .integration-subheading {
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: 1.15rem;
   font-weight: 700;
-  color: var(--color-ink);
-  margin-bottom: 24px;
+  color: var(--color-white);
+  margin-bottom: 16px;
 }
 
 .checklist-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px 32px;
-}
-
-@media (min-width: 540px) {
-  .checklist-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .checklist-item {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 4px 0;
+  padding: 2px 0;
   background: transparent;
   border: 0;
   font-family: var(--font-body);
   font-weight: 600;
-  font-size: 1rem;
-  color: var(--color-ink);
-  transition: color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out);
+  font-size: 0.98rem;
+  color: var(--color-white);
+  transition: opacity var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out);
 }
 
 .checklist-item:hover {
-  color: var(--color-primary-dark);
+  opacity: 0.88;
   transform: translateX(4px);
 }
 
 .checklist-item__dot {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
-  background-color: var(--color-primary);
+  background-color: var(--color-white);
   flex-shrink: 0;
 }
 
