@@ -225,6 +225,32 @@
 }
 
 /* Section 4: Agency Story + Featured Case Study Split */
+/* Section 4: Agency Story + Featured Case Study Split (3rd Section: #202020) */
+.section--charcoal {
+  background-color: var(--color-charcoal-bg);
+  color: var(--color-white);
+}
+
+.section--charcoal .eyebrow {
+  color: var(--color-primary-light);
+}
+
+.section--charcoal .section-heading {
+  color: var(--color-white);
+}
+
+.section--charcoal p {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.section--charcoal .text-link {
+  color: var(--color-primary-light);
+}
+
+.section--charcoal .case-study-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
 .story-split {
   display: grid;
   grid-template-columns: 1fr;
@@ -233,7 +259,33 @@
 }
 
 @media (min-width: 960px) {
-  .story-split {
+  /* Section 4: Agency Story + Featured Case Study Split (3rd Section: #202020) */
+.section--charcoal {
+  background-color: var(--color-charcoal-bg);
+  color: var(--color-white);
+}
+
+.section--charcoal .eyebrow {
+  color: var(--color-primary-light);
+}
+
+.section--charcoal .section-heading {
+  color: var(--color-white);
+}
+
+.section--charcoal p {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.section--charcoal .text-link {
+  color: var(--color-primary-light);
+}
+
+.section--charcoal .case-study-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.story-split {
     grid-template-columns: 1fr 1.05fr;
     gap: var(--space-16);
   }

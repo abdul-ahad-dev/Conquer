@@ -14,12 +14,13 @@
   --color-primary-light: #C68DF0;    /* Accessible purple accents on dark backgrounds */
   --color-primary-soft: #F4ECFB;     /* Subtle tinted section backgrounds */
 
-  /* Neutrals */
-  --color-ink: #111111;              /* Primary headings & dark buttons */
+  /* Neutrals — Competitor Charcoal Grey-Black (#333333) */
+  --color-ink: #333333;              /* Primary headings & dark buttons */
   --color-body: #4A4A52;             /* Body copy */
-  --color-muted: #767682;            /* Captions & labels */
-  --color-border: #E6E6EC;           /* Card & input borders */
-  --color-surface: #F5F5F7;          /* Light gray alternating sections */
+  --color-muted: #6E6E77;            /* Captions & labels */
+  --color-border: #E2E2E8;           /* Card & input borders */
+  --color-surface: #F1F1F1;          /* Light gray alternating sections */
   --color-white: #FFFFFF;
   --color-dark-bg: #0F0F12;          /* Footer & dark contrast bands */
+  --color-charcoal-bg: #202020;      /* 3rd section dark charcoal band */
 }
