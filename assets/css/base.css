@@ -187,7 +187,7 @@ p:last-child {
   color: rgba(255, 255, 255, 0.78);
 }
 
-/* Buttons — Strict WCAG Contrast (#FFFFFF text on #7827AF) */
+/* Buttons — Unified Coral-Red Palette (#FFFFFF text on #F25C4D) */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -220,7 +220,7 @@ p:last-child {
 
 .btn--primary:hover {
   background-color: var(--color-primary-hover);
-  box-shadow: var(--shadow-orchid);
+  box-shadow: var(--shadow-primary);
   transform: translateY(-2px);
 }
 
